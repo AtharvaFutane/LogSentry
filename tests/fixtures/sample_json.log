@@ -1,0 +1,4 @@
+{"timestamp": "2026-06-19T14:32:01Z", "level": "INFO", "message": "Service started", "service": "api"}
+{"timestamp": "2026-06-19T14:35:10Z", "level": "ERROR", "message": "DB connection failed", "service": "api"}
+{"timestamp": "2026-06-19T14:36:20Z", "message": "Missing level field", "service": "api"}
+this is not valid json

@@ -1,0 +1,26 @@
+sources:
+  - name: nginx_access
+    path: /var/log/nginx/access.log
+    format: nginx_access
+  - name: syslog
+    path: /var/log/syslog
+    format: syslog
+
+watcher:
+  poll_interval_seconds: 2
+  batch_size: 100
+
+alerts:
+  evaluation_interval_seconds: 30
+  rules:
+    - name: high_error_rate
+      severity: ERROR
+      threshold_count: 10
+      window_minutes: 5
+
+email:
+  smtp_host: smtp.gmail.com
+  smtp_port: 587
+  from_addr: alerts@example.com
+  to_addrs:
+    - you@example.com
